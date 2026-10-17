@@ -1,6 +1,6 @@
 # cpp-playground
 
-My C++ journey as an autodidact.
+Forever Growing Knowledge off C++
 
 ## Building
 
